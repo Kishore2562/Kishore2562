@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋 I'm Kishore Satya  <br>🎓 MCA Student | 💻 Junior Web Developer | 🚀 Creative Tech Enthusiast  <br><br>I enjoy building real-world, user-centric web applications that combine clean design with solid functionality.<br><br>🔹 Experience building interactive projects like maps, quizzes, dashboards & portfolios  <br>🔹 Passionate about Gen-Z focused ideas, and problem-solving products  <br><br>🌱 Currently improving my skills in:<br>• Full Stack Development  <br>• Performance-optimized frontend design  <br>>data analyst<br>>devops<br>🎯 Goal:<br>To secure a developer role where I can learn, build impactful products, and grow as a professional.
+Hi 👋 I'm Gonnabattula Satya Kishore  <br>🎓 MCA Student | 💻 Junior Web Developer | 🚀 Creative Tech Enthusiast  <br><br>I enjoy building real-world, user-centric web applications that combine clean design with solid functionality.<br><br>🔹 Experience building interactive projects like maps, quizzes, dashboards & portfolios  <br>🔹 Passionate about Gen-Z focused ideas, and problem-solving products  <br><br>🌱 Currently improving my skills in:<br>• Full Stack Development  <br>• Performance-optimized frontend design  <br>>data analyst<br>>devops<br>🎯 Goal:<br>To secure a developer role where I can learn, build impactful products, and grow as a professional.
 
 
 ## 🌐 Socials:
